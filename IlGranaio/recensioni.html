@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recensioni</title>
+       <link rel="stylesheet" href="stylerecensioni.css">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Slabo+27px&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+
+</head> 
+<nav>
+      <div class="logo">
+      <a href="index.html" class="logo-btn">
+      <img src="images/Gemini_Generated_Image_gdgtptgdgtptgdgt.png" alt="logo" />
+      </a>    
+      <a href="index.html" class="logo-btn"><h1>IL GRANAIO</h1>
+      </div>
+      <ul>
+        <li>
+          <a href="index.html">Chi siamo</a>
+        </li>
+        <li>
+          <a href="menu.html">Menu</a>
+        </li>
+        <li>
+          <a href="recensioni.html">Recensioni</a>
+        </li>
+        <li>
+          <a href="index.html">Dove Trovarci</a>
+        </li>
+        <li>
+          <a href="index.html">Contatti</a>
+        </li>
+      </ul>
+      <div class="hamburger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </div>
+    </nav>
+    <section id="recensioni" class="recensioni-section">
+  <h2 class="section-title">Recensioni dei Clienti</h2>
+
+  <div class="recensioni-container">
+    
+    <div class="rec-card">
+      <div class="rec-stars">★★★★★</div>
+      <p class="rec-text">“Atmosfera meravigliosa e piatti davvero eccezionali. Tornerò sicuramente!”</p>
+      <span class="rec-author">— Marta R.</span>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-stars">★★★★★</div>
+      <p class="rec-text">“Servizio impeccabile e sapori autentici. Il miglior ristorante della zona.”</p>
+      <span class="rec-author">— Luca P.</span>
+    </div>
+
+    <div class="rec-card">
+      <div class="rec-stars">★★★★☆</div>
+      <p class="rec-text">“Ottimi dolci e un’accoglienza calorosa. Consigliatissimo!”</p>
+      <span class="rec-author">— Giulia S.</span>
+    </div>
+    <div class="review-items">
+    </div>
+  </div>
+</section>
+<section id="lascia-recensione" class="rec-form-section">
+  <h2 class="section-title">Lascia una Recensione</h2>
+
+  <form class="rec-form" onsubmit="event.preventDefault(); alert('Grazie per la tua recensione!');">
+
+    <div class="form-group">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required placeholder="Inserisci il tuo nome">
+    </div>
+
+    <div class="form-group">
+      <label for="voto">Voto</label>
+      <select id="voto" name="voto" required>
+        <option value="">Seleziona</option>
+        <option>★★★★★</option>
+        <option>★★★★☆</option>
+        <option>★★★☆☆</option>
+        <option>★★☆☆☆</option>
+        <option>★☆☆☆☆</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="recensione">La tua Recensione</label>
+      <textarea id="recensione" name="recensione" rows="5" required placeholder="Scrivi qui la tua recensione..."></textarea>
+    </div>
+
+    <button type="submit" class="rec-btn">Invia Recensione</button>
+
+  </form>
+</section>
+</body>
+<link href='https://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
+<footer>
+  <p>&copy; 2024 Il Granaio. Tutti i diritti riservati.</p>
+</footer>
+</html>
